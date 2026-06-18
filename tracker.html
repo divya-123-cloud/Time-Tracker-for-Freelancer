@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Freelancer Time Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Track Your Work Time Here</h1>
+  </header>
+
+  <main>
+    <div class="button-group">
+      <button id="startBtn">Start Task</button>
+      <button id="stopBtn" disabled>Stop Task</button>
+    </div>
+
+    <div class="task-entry">
+      <input type="text" id="taskInput" placeholder="Enter your task">
+      <div id="timerDisplay">00d:00h:00m:00s</div>
+    </div>
+
+    <div class="controls">
+      <button id="historyBtn">Task History</button>
+    </div>
+
+    <div id="historySection" style="display:none;">
+      <table id="taskHistory">
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Duration</th>
+            <th>Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <button id="clearHistoryBtn">Clear All History</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Freelancer Tracker. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
